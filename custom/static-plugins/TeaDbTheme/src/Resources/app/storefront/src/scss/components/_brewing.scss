@@ -1,0 +1,23 @@
+.brewing {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-areas: "label value";
+  margin-bottom: 0;
+
+  .value {
+    grid-area: value;
+  }
+
+  .label {
+    grid-area: label;
+  }
+}
+
+.product-details-description-brewing {
+  margin: 1rem 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 0 7px rgba(0,0,0,.1);
+  padding: 1rem;
+  background-color: #f5f5f5;
+}

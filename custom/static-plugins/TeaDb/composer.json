@@ -1,0 +1,27 @@
+{
+    "name": "teadb/tea-db",
+    "description": "teadb/tea-db",
+    "type": "shopware-platform-plugin",
+    "version": "0.1.0",
+    "license": "proprietary",
+    "require": {
+        "shopware/core": "~6.7.0"
+    },
+    "extra": {
+        "shopware-plugin-class": "Teadb\\TeaDb",
+        "label": {
+            "de-DE": "TeaDb",
+            "en-GB": "TeaDb"
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Teadb\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Teadb\\Tests\\": "tests/"
+        }
+    }
+}

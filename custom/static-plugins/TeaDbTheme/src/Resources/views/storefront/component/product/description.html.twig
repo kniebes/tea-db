@@ -1,0 +1,31 @@
+{% sw_extends '@Storefront/storefront/component/product/description.html.twig' %}
+
+{% block component_product_description_content %}
+
+    {% block component_product_description_content_text %}
+        {{ parent() }}
+    {% endblock %}
+
+
+    <div class="product-details-description-brewing">
+        <p class="brewing">
+            <span class="label">Gefäß:</span>
+            <span class="value">{{ product.customFields.teadb_binding_size }}</span>
+        </p>
+        <p class="brewing">
+            <span class="label">Menge:</span>
+            <span class="value">{{ product.customFields.teadb_amount_of_tea }}</span>
+        </p>
+        <p class="brewing">
+            <span class="label">Temperatur:</span>
+            <span class="value">{{ product.customFields.teadb_temperature }} °C</span>
+        </p>
+        <p class="brewing">
+            <span class="label">Ziehzeiten:</span>
+            <span class="value">{{ product.customFields.teadb_times }}</span>
+        </p>
+        {% block component_product_description_content_properties %}
+            {{ parent() }}
+        {% endblock %}
+    </div>
+{% endblock %}

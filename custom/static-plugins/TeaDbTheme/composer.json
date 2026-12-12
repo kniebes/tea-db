@@ -1,0 +1,22 @@
+{
+  "name": "teadb/tea-db-theme",
+  "description": "TeaDB Theme",
+  "type": "shopware-platform-plugin",
+  "license": "MIT",
+  "version": "0.1.0",
+  "require": {
+    "shopware/core": "~6.7.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "TeaDbTheme\\": "src/"
+    }
+  },
+  "extra": {
+    "shopware-plugin-class": "TeaDbTheme\\TeaDbTheme",
+    "label": {
+      "de-DE": "Theme TeaDbTheme plugin",
+      "en-GB": "Theme TeaDbTheme plugin"
+    }
+  }
+}

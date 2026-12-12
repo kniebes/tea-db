@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<custom-fields xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+               xsi:noNamespaceSchemaLocation="https://raw.githubusercontent.com/shopware/shopware/trunk/src/Core/System/CustomField/Schema/custom-fields-1.0.xsd">
+    <custom-field-set>
+        <name>teadb_brewing</name>
+        <label>Brewing</label>
+        <label lang="de-DE">Zubereitung</label>
+        <related-entities>
+            <product/>
+        </related-entities>
+        <fields>
+            <text name="teadb_binding_size">
+                <label>Vessel size</label>
+                <label lang="de-DE">Gefäßgröße</label>
+                <position>1</position>
+            </text>
+            <text name="teadb_amount_of_tea">
+                <label>Amount</label>
+                <label lang="de-DE">Menge</label>
+                <position>2</position>
+            </text>
+            <int name="teadb_temperature">
+                <label>Temperature</label>
+                <label lang="de-DE">Temperatur</label>
+                <position>3</position>
+            </int>
+            <text name="teadb_times">
+                <label>Brewing Times</label>
+                <label lang="de-DE">Ziehzeiten</label>
+                <position>4</position>
+            </text>
+        </fields>
+    </custom-field-set>
+</custom-fields>

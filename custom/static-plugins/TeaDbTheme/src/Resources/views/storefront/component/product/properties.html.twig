@@ -1,0 +1,21 @@
+{% sw_extends '@Storeforont/storefront/component/product/properties.html.twig' %}
+
+{% block component_product_properties_inner %}
+
+    {% for group in product.sortedProperties %}
+        {% block component_product_properties_table_row %}
+            <p class="brewing">
+                {% block component_product_properties_item_label %}
+                    <span class="label">{{ group.translated.name|e }}:</span>
+                {% endblock %}
+
+                {% block component_product_properties_item_value %}
+                    <span class="value">
+                        <span>{{ group.options|map(option => "#{option.translated.name}")|join(', ') }}</span>
+                    </span>
+                {% endblock %}
+            </p>
+        {% endblock %}
+    {% endfor %}
+
+{% endblock %}

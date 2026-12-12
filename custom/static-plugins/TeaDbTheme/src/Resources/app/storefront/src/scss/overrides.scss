@@ -1,0 +1,25 @@
+/*
+Override variable defaults
+==================================================
+This file is used to override default SCSS variables from the Shopware Storefront or Bootstrap.
+
+Because of the !default flags, theme variable overrides have to be declared beforehand.
+https://getbootstrap.com/docs/5.3/customize/sass/#variable-defaults
+*/
+
+.product-name {
+  &.list-style {
+    font-weight: inherit;
+    font-size: 1rem;
+  }
+}
+
+.product-box.box-standard {
+  border-color: #ddd;
+  border-radius: 4px;
+  box-shadow: 0 0 7px rgba(0,0,0,.1);
+}
+
+.btn {
+  border-radius: 4px !important;
+}

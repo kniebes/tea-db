@@ -1,0 +1,39 @@
+{% sw_extends '@Storefront/storefront/component/product/card/box-standard.html.twig' %}
+
+
+{% block component_product_box_image %}{% endblock %}
+
+{% block component_product_box_rating %}{% endblock %}
+
+{% block component_product_box_name %}
+    <a href="{{ seoUrl('frontend.detail.page', routeArguments) }}"
+       title="{{ name }}"
+       class="product-name list-style">
+        {{ name }}
+    </a>
+{% endblock %}
+
+{% block component_product_box_variant_characteristics %}{% endblock %}
+
+{% block component_product_box_description %}
+    <p class="brewing">
+        <span class="label">Gefäß:</span>
+        <span class="value">{{ product.customFields.teadb_binding_size }}</span>
+    </p>
+    <p class="brewing">
+        <span class="label">Menge:</span>
+        <span class="value">{{ product.customFields.teadb_amount_of_tea }}</span>
+    </p>
+    <p class="brewing">
+        <span class="label">Temperatur:</span>
+        <span class="value">{{ product.customFields.teadb_temperature }} °C</span>
+    </p>
+    <p class="brewing">
+        <span class="label">Ziehzeiten:</span>
+        <span class="value">{{ product.customFields.teadb_times }}</span>
+    </p>
+{% endblock %}
+
+{% block component_product_box_price %}{% endblock %}
+
+{% block component_product_box_action %}{% endblock %}
